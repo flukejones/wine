@@ -450,6 +450,18 @@ BOOL WINAPI IsImmersiveProcess( HANDLE process )
 }
 
 /**********************************************************************
+ * DwmGetDxSharedSurface [USER32.@]
+ */
+BOOL WINAPI DwmGetDxSharedSurface( HWND hwnd, HANDLE *surface, LUID *adapter, ULONG *format,
+                                   ULONG *present_flags, ULONGLONG *update_id )
+{
+    FIXME( "hwnd %p, surface %p, adapter %p, format %p, present_flags %p, update_id %p stub!\n",
+           hwnd, surface, adapter, format, present_flags, update_id );
+    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
+    return FALSE;
+}
+
+/**********************************************************************
  * IsWindowRedirectedForPrint [USER32.@]
  */
 BOOL WINAPI IsWindowRedirectedForPrint( HWND hwnd )

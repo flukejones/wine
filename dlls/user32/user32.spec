@@ -442,7 +442,7 @@
 @ stdcall DrawTextExA(long str long ptr long ptr)
 @ stdcall DrawTextExW(long wstr long ptr long ptr)
 @ stdcall DrawTextW(long wstr long ptr long)
-# @ stub DwmGetDxSharedSurface
+@ stdcall DwmGetDxSharedSurface(long ptr ptr ptr ptr ptr)
 # @ stub DwmGetRemoteSessionOcclusionEvent
 # @ stub DwmGetRemoteSessionOcclusionState
 # @ stub DwmKernelShutdown
